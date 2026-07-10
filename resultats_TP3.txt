@@ -1,0 +1,15 @@
+===== TP3 - Resultats =====
+
+--- Exercice 1: Installation WSL2 ---
+WSL2 verifie avec: wsl --list --verbose
+Resultat: Ubuntu Running VERSION 2
+Confirmation: environnement Linux natif deja operationnel
+
+--- Exercice 2: Installation Docker avec WSL ---
+Docker Desktop installe et configure
+WSL Integration activee pour Ubuntu (Settings > Resources > WSL Integration)
+Utilisateur ajoute au groupe docker: sudo usermod -aG docker $USER
+Verification: docker --version -> Docker version 29.6.1
+Test reussi: docker run hello-world -> "Hello from Docker!"
+
+Exercice 1 et 2: TERMINES avec succes
